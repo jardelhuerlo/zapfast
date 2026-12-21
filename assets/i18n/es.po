@@ -4123,3 +4123,21 @@ msgstr "Intro envía"
 
 #~ msgid "Next pinned message"
 #~ msgstr "Siguiente mensaje fijado"
+
+#: src/ui/settings.rs
+msgid "Bubbles for favorite chats"
+msgstr "Burbujas para los chats favoritos"
+
+#: src/ui/settings.rs
+msgid ""
+"While ZapFast is minimized or behind other windows, favorite chats with "
+"unread messages float above everything. Click one to open it, right-click "
+"to hide it."
+msgstr ""
+"Mientras ZapFast está minimizado o detrás de otras ventanas, los chats "
+"favoritos con mensajes sin leer flotan encima de todo. Haz clic en uno para "
+"abrirlo o clic derecho para ocultarlo."
+
+#: src/ui/bubbles.rs
+msgid "{name}: unread messages. Click to open, right-click to hide."
+msgstr "{name}: mensajes sin leer. Clic para abrir, clic derecho para ocultar."
