@@ -567,6 +567,14 @@ fn sections(app: &App) -> Vec<Section> {
             translated(locale, "When off, they say only “New message”."),
             |settings| &mut settings.notification_content,
         );
+        notifications.toggle(
+            translated(locale, "Bubbles for favorite chats"),
+            translated(
+                locale,
+                "While ZapFast is minimized or behind other windows, favorite chats with unread messages float above everything. Click one to open it, right-click to hide it.",
+            ),
+            |settings| &mut settings.favorite_bubbles,
+        );
         notifications.row(title, description, |ui, app| sound_control(ui, app, false));
         notifications.row(
             translated(locale, "Limit repeat notifications"),

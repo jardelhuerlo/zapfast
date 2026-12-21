@@ -846,6 +846,7 @@ impl Shell {
         }
         app.background_frame(ctx);
         app.window_logic(ctx);
+        zapfast::ui::bubbles::show(app, ctx);
         #[cfg(all(unix, not(target_os = "macos")))]
         self.links.drive(ctx, frame);
         #[cfg(target_os = "windows")]

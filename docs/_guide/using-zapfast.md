@@ -1175,6 +1175,11 @@ mutes all of that number's notifications while it stays connected, and leaves
 its unread chats out of the app icon's badge, as a muted chat's are.
 To keep messages off the screen, turn off **Show message content in
 notifications** in Settings: notifications then say only "New message".
+To keep an eye on a few people, mark their chats as favorites: while ZapFast
+is minimized or behind other windows, a small card above every window lists
+the favorites with unread messages. Click one to open it, right-click it to
+hide it until the next message, or drag the card aside. Turn it off with
+**Bubbles for favorite chats** in **Settings > Notifications**.
 To hear less from busy chats, set **Limit repeat notifications** in
 **Settings > Notifications** to direct messages, groups, or both: a chat then
 sends one notification, then stays quiet for 10 minutes or until you read it,

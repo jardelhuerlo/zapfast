@@ -1011,6 +1011,8 @@ pub struct App {
     dock: Option<fastframe_tray::Dock>,
     /// The unread level the tray icon shows (`util::tray_badge_level`).
     tray_badge: u32,
+    /// The floating bubbles of favorite chats with unread messages.
+    pub favorite_bubbles: crate::ui::bubbles::State,
     /// A new window asks for the focus with its first frame.
     wants_focus: bool,
     /// A new window that should open maximized and has not shown it yet.
@@ -1911,6 +1913,7 @@ impl App {
             tray_failed: false,
             dock: None,
             tray_badge: 0,
+            favorite_bubbles: Default::default(),
             wants_focus: false,
             pending_maximize: None,
             account_wheeled: None,
