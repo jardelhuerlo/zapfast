@@ -207,11 +207,15 @@ name or description, in the interface language or in English.
   one row per favorite chat that has unread messages (its picture, its name
   and how many messages wait, five at most). Click a row to open the chat,
   right-click it to hide it until a new message arrives, and drag the card to
-  move it; it reopens where you left it until ZapFast quits. Muted, archived
-  and locked chats get no row, nothing shows behind the app lock, and with
-  message content off a single row says only "New message". The card belongs
-  to the window, so closing ZapFast to the tray hides it. On Wayland the
-  compositor places it and may not keep it on top. Applies to every account.
+  move it. It first appears near the top right of the screen the ZapFast
+  window is on; once dragged, it reopens where you left it until ZapFast
+  quits. A new message brings it back above other always-on-top windows, and
+  it shows over games in borderless or windowed mode, but not over a game in
+  exclusive fullscreen. Muted, archived and locked chats get no row, nothing
+  shows behind the app lock, and with message content off a single row says
+  only "New message". The card belongs to the window, so closing ZapFast to
+  the tray hides it. On Wayland the compositor places it and may not keep it
+  on top. Applies to every account.
 - **Message sound** and **Mention sound**: Pidgin's sounds, the system sound,
   none, or an audio file. On macOS, Pidgin's sounds and the system sound play
   with the notification, so Do Not Disturb, Focus, and the notification
